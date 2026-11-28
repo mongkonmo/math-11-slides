@@ -831,6 +831,9 @@ body.mode-present .deck-table.notation-table { margin: 1cqh auto; }
 body.mode-present .deck-table.notation-table :is(th, td) { padding: 0.55cqh 2.5cqw; }
 .notation-table caption { caption-side: bottom; padding-top: 0.5rem; }
 body.mode-present .notation-table caption { padding-top: 1cqh; }
+/* The table's title appears with the last row, once the whole table is shown. */
+body.mode-present .notation-table caption { visibility: hidden; }
+body.mode-present .notation-table:has(tbody tr:last-child.revealed) caption { visibility: visible; }
 /* Definition 11.1.3 on one slide: tighter line spacing and formula margins only, same type size (as the 10.2 and 10.3 decks). */
 body.mode-present [data-slide-id="def-test-stat-2proportion"] .callout { line-height: 1.12; margin: 1cqh 0 0; padding-bottom: 0.8cqh; }
 body.mode-present [data-slide-id="def-test-stat-2proportion"] .callout p { margin: 0.2cqh 0; }
